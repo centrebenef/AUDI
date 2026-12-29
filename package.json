@@ -1,0 +1,19 @@
+{
+  "name": "audi-studio",
+  "version": "1.0.0",
+  "description": "Studio automobile interactif",
+  "main": "index.js",
+  "scripts": {
+    "start": "python server.py",
+    "build": "python build.py",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "private": true
+}

@@ -1,0 +1,309 @@
+[
+  {
+    "id": "a6",
+    "name": "Audi A6 Sedan",
+    "trim": "TFSI",
+    "engine": "2.0 TFSI",
+    "power": 204,
+    "kw": 150,
+    "torque": 340,
+    "drive": "Traction",
+    "type": "Berline",
+    "source": "https://www.audi.com/en/media-releases/business-class-at-its-most-elegant-the-new-a6-sedan-16602",
+    "versions": [
+      {
+        "trim": "TFSI",
+        "engine": "2.0 TFSI",
+        "power": 204,
+        "kw": 150,
+        "torque": 340,
+        "drive": "Traction",
+        "source": "https://www.audi.com/en/media-releases/business-class-at-its-most-elegant-the-new-a6-sedan-16602"
+      },
+      {
+        "trim": "TDI",
+        "engine": "2.0 TDI",
+        "power": 204,
+        "kw": 150,
+        "torque": 400,
+        "drive": "Traction",
+        "source": "https://www.audi.com/en/media-releases/business-class-at-its-most-elegant-the-new-a6-sedan-16602"
+      },
+      {
+        "trim": "3.0 TFSI MHEV plus",
+        "engine": "3.0 TFSI V6",
+        "power": 367,
+        "kw": 270,
+        "torque": 550,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/business-class-at-its-most-elegant-the-new-a6-sedan-16602"
+      }
+    ]
+  },
+  {
+    "id": "a5",
+    "name": "Audi A5 Sedan",
+    "trim": "TFSI S tronic",
+    "power": 204,
+    "kw": 150,
+    "torque": 340,
+    "drive": "Traction",
+    "engine": "2.0 TFSI",
+    "type": "Berline",
+    "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1405/file_en/948f5a9c619c0d53f4eb49277d1505997a2/eTD-Audi-A5-Sedan-TFSI-S_tronic-150kW_260203.pdf",
+    "versions": [
+      {
+        "trim": "TFSI S tronic",
+        "engine": "2.0 TFSI",
+        "power": 204,
+        "kw": 150,
+        "torque": 340,
+        "drive": "Traction",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1405/file_en/948f5a9c619c0d53f4eb49277d1505997a2/eTD-Audi-A5-Sedan-TFSI-S_tronic-150kW_260203.pdf"
+      },
+      {
+        "trim": "TFSI quattro S tronic",
+        "engine": "2.0 TFSI",
+        "power": 204,
+        "kw": 150,
+        "torque": 340,
+        "drive": "quattro",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1403/file_en/ac06e9d40b2301c1dc02954ef192ff57492310ed/eTD-Audi-A5-Sedan-TFSI-quattro-S_tronic-150kW_260203.pdf"
+      }
+    ]
+  },
+  {
+    "id": "a3",
+    "name": "Audi A3 Sportback",
+    "trim": "TFSI S tronic MHEV",
+    "power": 150,
+    "kw": 110,
+    "torque": 250,
+    "drive": "Traction",
+    "engine": "1.5 TFSI",
+    "type": "Compacte",
+    "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1193/file_en/542cc21d6dfd710f974532f8eb9ba7e11e896550/eTD-Audi-A3-Sportback-TFSI-S_tronic-110kW-MHEV_250605.pdf",
+    "versions": [
+      {
+        "trim": "TFSI S tronic MHEV",
+        "engine": "1.5 TFSI",
+        "power": 150,
+        "kw": 110,
+        "torque": 250,
+        "drive": "Traction",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1193/file_en/542cc21d6dfd710f974532f8eb9ba7e11e896550/eTD-Audi-A3-Sportback-TFSI-S_tronic-110kW-MHEV_250605.pdf"
+      },
+      {
+        "trim": "TDI S tronic",
+        "engine": "2.0 TDI",
+        "power": 150,
+        "kw": 110,
+        "torque": 360,
+        "drive": "Traction",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1018/file_en/187919015cf7213b596cdbb4389de26c49cb3d48/eTD-Audi-A3-Sportback-TDI-S_tronic-110kW_260203.pdf"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "name": "Audi Q3 SUV",
+    "trim": "TFSI",
+    "engine": "1.5 TFSI",
+    "power": 150,
+    "kw": 110,
+    "torque": 250,
+    "drive": "Traction",
+    "type": "SUV",
+    "source": "https://www.audi.com/en/media-releases/versatile-sporty-and-digitally-connected-the-new-audi-q3-16771",
+    "versions": [
+      {
+        "trim": "TFSI",
+        "engine": "1.5 TFSI",
+        "power": 150,
+        "kw": 110,
+        "torque": 250,
+        "drive": "Traction",
+        "source": "https://www.audi.com/en/media-releases/versatile-sporty-and-digitally-connected-the-new-audi-q3-16771"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "name": "Audi Q5 SUV",
+    "trim": "TFSI quattro S tronic",
+    "power": 204,
+    "kw": 150,
+    "torque": 340,
+    "drive": "quattro",
+    "engine": "2.0 TFSI",
+    "type": "SUV",
+    "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1027/file_en/2cbcea158f0fd003e5a1519697c726fc3e844d8b/eTD-Audi-Q5-SUV-TFSI-quattro-S-tronic-150kW_260204.pdf",
+    "versions": [
+      {
+        "trim": "TFSI quattro S tronic",
+        "engine": "2.0 TFSI",
+        "power": 204,
+        "kw": 150,
+        "torque": 340,
+        "drive": "quattro",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1027/file_en/2cbcea158f0fd003e5a1519697c726fc3e844d8b/eTD-Audi-Q5-SUV-TFSI-quattro-S-tronic-150kW_260204.pdf"
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "name": "Audi Q6 SUV e-tron",
+    "trim": "quattro",
+    "power": 387,
+    "kw": 285,
+    "torque": null,
+    "drive": "Transmission int?grale",
+    "engine": "?lectrique",
+    "type": "?lectrique",
+    "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1377/file_en/36274eb3cc996694bc7a28731326badea17e9ac9/eTD-Audi-Q6-SUV-e-tron-quattro-285kW_250303.pdf",
+    "versions": [
+      {
+        "trim": "quattro",
+        "engine": "?lectrique",
+        "power": 387,
+        "kw": 285,
+        "torque": null,
+        "drive": "Transmission int?grale",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1377/file_en/36274eb3cc996694bc7a28731326badea17e9ac9/eTD-Audi-Q6-SUV-e-tron-quattro-285kW_250303.pdf"
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "name": "Audi Q7",
+    "trim": "55 TFSI quattro",
+    "engine": "3.0 TFSI V6",
+    "power": 340,
+    "kw": 250,
+    "torque": 500,
+    "drive": "quattro",
+    "type": "SUV",
+    "source": "https://www.audi.com/en/media-releases/strong-in-design-comfort-and-technologythe-revised-audi-q7-15849",
+    "versions": [
+      {
+        "trim": "55 TFSI quattro",
+        "engine": "3.0 TFSI V6",
+        "power": 340,
+        "kw": 250,
+        "torque": 500,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/strong-in-design-comfort-and-technologythe-revised-audi-q7-15849"
+      },
+      {
+        "trim": "45 TDI quattro",
+        "engine": "3.0 TDI V6",
+        "power": 231,
+        "kw": 170,
+        "torque": 500,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/strong-in-design-comfort-and-technologythe-revised-audi-q7-15849"
+      }
+    ]
+  },
+  {
+    "id": "q8",
+    "name": "Audi Q8",
+    "trim": "55 TFSI quattro",
+    "engine": "3.0 TFSI V6",
+    "power": 340,
+    "kw": 250,
+    "torque": 500,
+    "drive": "quattro",
+    "type": "SUV",
+    "source": "https://www.audi.com/en/media-releases/expressive-design-and-new-lighting-technology-the-upgraded-audi-q8-15555",
+    "versions": [
+      {
+        "trim": "55 TFSI quattro",
+        "engine": "3.0 TFSI V6",
+        "power": 340,
+        "kw": 250,
+        "torque": 500,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/expressive-design-and-new-lighting-technology-the-upgraded-audi-q8-15555"
+      },
+      {
+        "trim": "50 TDI quattro",
+        "engine": "3.0 TDI V6",
+        "power": 286,
+        "kw": 210,
+        "torque": 600,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/expressive-design-and-new-lighting-technology-the-upgraded-audi-q8-15555"
+      }
+    ]
+  },
+  {
+    "id": "a8",
+    "name": "Audi A8",
+    "trim": "55 TFSI quattro",
+    "engine": "3.0 TFSI V6",
+    "power": 340,
+    "kw": 250,
+    "torque": 500,
+    "drive": "quattro",
+    "type": "Berline",
+    "source": "https://www.audi.com/en/media-releases/sharpened-design-and-innovative-technologies-for-the-flagship-the-enhanced-audi-a8-14358",
+    "versions": [
+      {
+        "trim": "55 TFSI quattro",
+        "engine": "3.0 TFSI V6",
+        "power": 340,
+        "kw": 250,
+        "torque": 500,
+        "drive": "quattro",
+        "source": "https://www.audi.com/en/media-releases/sharpened-design-and-innovative-technologies-for-the-flagship-the-enhanced-audi-a8-14358"
+      }
+    ]
+  },
+  {
+    "id": "rs3",
+    "name": "Audi RS 3 Sportback",
+    "trim": "TFSI quattro",
+    "engine": "2.5 TFSI 5 cylindres",
+    "power": 400,
+    "kw": 294,
+    "torque": 500,
+    "drive": "quattro",
+    "type": "Sport",
+    "source": "https://media.audi.com/is/content/audi/nemo/nz/specifications/2024-October/RS%203%20MY25%20Specifications%200.2.pdf",
+    "versions": [
+      {
+        "trim": "TFSI quattro",
+        "engine": "2.5 TFSI 5 cylindres",
+        "power": 400,
+        "kw": 294,
+        "torque": 500,
+        "drive": "quattro",
+        "source": "https://media.audi.com/is/content/audi/nemo/nz/specifications/2024-October/RS%203%20MY25%20Specifications%200.2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "rs6",
+    "name": "Audi RS 6 Avant",
+    "trim": "performance",
+    "power": 630,
+    "kw": 463,
+    "torque": 850,
+    "drive": "quattro",
+    "engine": "4.0 TFSI V8",
+    "type": "Sport",
+    "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1370/file_en/166de9727de38a5c299b6abc81e611a4b7b28256/eTD-Audi-RS6-Avant-performance-TFSI-463kW_241008.pdf",
+    "versions": [
+      {
+        "trim": "performance",
+        "engine": "4.0 TFSI V8",
+        "power": 630,
+        "kw": 463,
+        "torque": 850,
+        "drive": "quattro",
+        "source": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1370/file_en/166de9727de38a5c299b6abc81e611a4b7b28256/eTD-Audi-RS6-Avant-performance-TFSI-463kW_241008.pdf"
+      }
+    ]
+  }
+]
